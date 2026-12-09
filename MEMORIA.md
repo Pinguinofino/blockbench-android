@@ -1,3 +1,5 @@
 # Memoria del proyecto
 
 - 2026-12-09: Se crea un wrapper Android (WebView + WebViewAssetLoader) de Blockbench 5.2.4 a partir del AppImage adjunto; assets en `android/app/src/main/assets/web`. El APK se compila con GitHub Actions (`.github/workflows/android.yml`, JDK 17, Gradle 8.7, AGP 8.5.2, compileSdk 34). Las descargas Blob se interceptan con `bb_android_shim.js`.
+- 2026-12-09: El `dist/bundle.js` del AppImage es un build Electron y no funciona en WebView (bootstrap de Electron, `isWeb:!1`). Se sustituye por el build web oficial de `web.blockbench.net` (md5 `d9526ee3953695e3179b17d4457590dc`), que coincide con la revisión del precache del service worker de 5.2.4.
+- 2026-12-09: Repo publicado en `github.com/Pinguinofino/blockbench-android`. El workflow compila el APK debug; se corrigieron clases Kotlin duplicadas con `kotlin-bom:1.8.22`. El shim de descargas se inyecta al inicio del documento cuando WebView lo soporta. APK resultante: `Blockbench-5.2.4-android-debug.apk` (8,2 MB, descargado del artifact).

@@ -2,7 +2,6 @@
     if (window.__bbAndroidBridgeReady) {
         return;
     }
-    window.__bbAndroidBridgeReady = true;
 
     var bridge = window.AndroidBridge;
     if (!bridge) {
@@ -171,4 +170,6 @@
             return originalSaveAs.apply(this, arguments);
         };
     }
+
+    window.__bbAndroidBridgeReady = true;
 })();
