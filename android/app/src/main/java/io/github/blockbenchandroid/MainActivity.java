@@ -25,10 +25,13 @@ import androidx.activity.result.contract.ActivityResultContracts;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.webkit.WebViewAssetLoader;
 import androidx.webkit.WebViewClientCompat;
+import androidx.webkit.WebViewCompat;
+import androidx.webkit.WebViewFeature;
 
 import java.io.ByteArrayOutputStream;
 import java.io.InputStream;
 import java.io.OutputStream;
+import java.util.Collections;
 
 public class MainActivity extends AppCompatActivity {
 
@@ -125,6 +128,11 @@ public class MainActivity extends AppCompatActivity {
         webView.addJavascriptInterface(new AndroidBridge(), "AndroidBridge");
 
         shimSource = readAsset("web/bb_android_shim.js");
+        if (!shimSource.isEmpty()
+                && WebViewFeature.isFeatureSupported(WebViewFeature.DOCUMENT_START_SCRIPT)) {
+            WebViewCompat.addDocumentStartJavaScript(
+                    webView, shimSource, Collections.singleton("*"));
+        }
 
         webView.setWebViewClient(new WebViewClientCompat() {
             @Override
