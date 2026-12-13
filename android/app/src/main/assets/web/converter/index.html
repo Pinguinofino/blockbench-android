@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+	<meta name="theme-color" content="#121418">
+	<title>Conversor de modelos</title>
+	<link rel="stylesheet" href="converter.css">
+</head>
+<body>
+	<main class="layout">
+		<header class="hero">
+			<div>
+				<p class="eyebrow">Blockbench Android</p>
+				<h1>Conversor de modelos</h1>
+				<p class="lead">Convierte GLB, glTF, OBJ, STL, PLY y Collada (DAE) sin salir de la app.</p>
+			</div>
+			<div class="badge">Local</div>
+		</header>
+
+		<section id="drop_zone" class="panel drop_zone">
+			<input id="file_input" type="file" multiple accept=".glb,.gltf,.obj,.stl,.ply,.dae,.bin,.png,.jpg,.jpeg,.webp,.ktx2">
+			<label for="file_input" class="drop_label">
+				<span class="drop_icon">+</span>
+				<strong>Elige un modelo o arrástralo aquí</strong>
+				<span>Añade también los .bin o texturas si el glTF los usa.</span>
+			</label>
+		</section>
+
+		<section id="files_panel" class="panel" hidden>
+			<div class="panel_head">
+				<h2>Archivos</h2>
+				<button id="clear_files" class="ghost" type="button">Quitar todo</button>
+			</div>
+			<div id="file_list" class="file_list"></div>
+			<label id="main_file_row" class="field" hidden>
+				<span>Modelo principal</span>
+				<select id="main_file_select"></select>
+			</label>
+		</section>
+
+		<section class="panel options">
+			<div class="panel_head">
+				<h2>Salida</h2>
+			</div>
+			<label class="field">
+				<span>Formato</span>
+				<select id="output_format">
+					<option value="glb">GLB (glTF binario)</option>
+					<option value="gltf">glTF 2.0 (JSON)</option>
+					<option value="obj">OBJ Wavefront</option>
+					<option value="stl">STL</option>
+					<option value="ply">PLY</option>
+					<option value="dae">Collada (DAE)</option>
+				</select>
+			</label>
+			<label id="stl_ascii_row" class="check" hidden>
+				<input id="stl_ascii" type="checkbox">
+				<span>STL en texto ASCII</span>
+			</label>
+			<label class="check">
+				<input id="keep_colors" type="checkbox" checked>
+				<span>Conservar colores de vértice en PLY y glTF</span>
+			</label>
+			<p id="format_help" class="hint"></p>
+		</section>
+
+		<div class="actions">
+			<button id="convert_button" class="primary" type="button" disabled>Convertir</button>
+			<button id="save_button" class="secondary" type="button" disabled>Guardar en Descargas</button>
+		</div>
+
+		<p id="status" class="status" role="status" aria-live="polite"></p>
+
+		<section id="result" class="panel result" hidden>
+			<h2>Listo</h2>
+			<p id="result_name" class="result_name"></p>
+			<p id="result_meta" class="hint"></p>
+		</section>
+	</main>
+	<script src="converter-core.js"></script>
+	<script src="converter-gltf.js"></script>
+	<script src="converter-export.js"></script>
+	<script src="converter-ui.js"></script>
+</body>
+</html>

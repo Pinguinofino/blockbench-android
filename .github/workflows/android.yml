@@ -31,13 +31,20 @@ jobs:
         with:
           gradle-version: '8.7'
 
-      - name: Build debug APK
+      - name: Build debug APKs
         working-directory: android
-        run: gradle assembleDebug --no-daemon --stacktrace
+        run: gradle assembleNormalDebug assemblePluginsDebug --no-daemon --stacktrace
 
-      - name: Upload APK
+      - name: Upload normal APK
         uses: actions/upload-artifact@v4
         with:
-          name: blockbench-android-debug
-          path: android/app/build/outputs/apk/debug/*.apk
+          name: blockbench-android-normal
+          path: android/app/build/outputs/apk/normal/debug/*.apk
+          if-no-files-found: error
+
+      - name: Upload plugins APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: blockbench-android-plugins
+          path: android/app/build/outputs/apk/plugins/debug/*.apk
           if-no-files-found: error

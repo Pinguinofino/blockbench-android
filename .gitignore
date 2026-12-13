@@ -12,3 +12,7 @@ android/.idea/
 *.apk
 *.aab
 *.keystore
+
+# Shim Node
+tools/nodeshim/node_modules/
+__pycache__/

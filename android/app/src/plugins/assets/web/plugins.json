@@ -1,0 +1,667 @@
+{
+  "minecraft_title_generator": {
+    "title": "Minecraft Title Generator",
+    "icon": "icon.png",
+    "author": "Ewan Howell",
+    "description": "Create Minecraft-styled title models!",
+    "tags": [
+      "Minecraft",
+      "Title",
+      "Logo"
+    ],
+    "version": "1.10.5",
+    "min_version": "5.0.0",
+    "variant": "both",
+    "creation_date": "2023-06-10",
+    "await_loading": true,
+    "contributes": {
+      "formats": [
+        "minectaft_title"
+      ]
+    },
+    "has_changelog": true,
+    "website": "https://ewanhowell.com/plugins/minecraft-title-generator/",
+    "repository": "https://github.com/ewanhowell5195/blockbenchPlugins/tree/main/minecraft-title-generator",
+    "bug_tracker": "https://github.com/ewanhowell5195/blockbenchPlugins/issues/new?title=[Minecraft Title Generator]"
+  },
+  "geckolib": {
+    "title": "GeckoLib Models & Animations",
+    "author": "Eliot Lash, Tslat, Gecko, McHorse",
+    "contributors": [
+      "Zigy"
+    ],
+    "icon": "icon.png",
+    "description": "Create animated blocks, items, entities, and armor for the GeckoLib java mod library.",
+    "tags": [
+      "Minecraft: Java Edition"
+    ],
+    "version": "4.2.5",
+    "min_version": "5.0.0",
+    "max_version": "6.0.0",
+    "await_loading": true,
+    "variant": "both",
+    "has_changelog": true,
+    "website": "https://github.com/bernie-g/geckolib/wiki",
+    "repository": "https://github.com/JannisX11/blockbench-plugins/tree/master/plugins/geckolib",
+    "bug_tracker": "https://github.com/bernie-g/geckolib/issues"
+  },
+  "minecraft_entity_wizard": {
+    "title": "Minecraft Entity Wizard",
+    "author": "JannisX11 & Mojang Studios",
+    "icon": "icon.png",
+    "description": "Create entities for Minecraft: Bedrock Edition! Start with the looks and behavior of a vanilla entity, and turn it into your own creation!",
+    "tags": [
+      "Minecraft: Bedrock Edition"
+    ],
+    "version": "1.8.3",
+    "min_version": "4.8.0",
+    "variant": "both",
+    "creation_date": "2021-08-04",
+    "bug_tracker": "https://github.com/JannisX11/minecraft-wizards/issues/new/choose",
+    "has_changelog": true
+  },
+  "minecraft_item_wizard": {
+    "title": "Minecraft Item Wizard",
+    "author": "JannisX11 & Mojang Studios",
+    "icon": "icon.png",
+    "description": "Create custom items for Minecraft: Bedrock Edition!",
+    "tags": [
+      "Minecraft: Bedrock Edition"
+    ],
+    "version": "1.2.4",
+    "min_version": "4.8.0",
+    "variant": "both",
+    "creation_date": "2023-09-19",
+    "bug_tracker": "https://github.com/JannisX11/minecraft-wizards/issues/new/choose",
+    "has_changelog": true
+  },
+  "cem_template_loader": {
+    "title": "CEM Template Loader",
+    "icon": "icon.png",
+    "author": "Ewan Howell",
+    "description": "Load template Java Edition entity models for use with OptiFine CEM. Also includes an animation editor, so that you can create custom entity animations.",
+    "tags": [
+      "Minecraft: Java Edition",
+      "OptiFine",
+      "Templates"
+    ],
+    "version": "9.2.0",
+    "min_version": "5.0.0",
+    "variant": "both",
+    "creation_date": "2020-02-02",
+    "has_changelog": true,
+    "website": "https://ewanhowell.com/plugins/cem-template-loader/",
+    "repository": "https://github.com/ewanhowell5195/blockbenchPlugins/tree/main/cem_template_loader",
+    "bug_tracker": "https://github.com/ewanhowell5195/blockbenchPlugins/issues/new?title=[CEM Template Loader]"
+  },
+  "colour_gradient_generator": {
+    "title": "Colour Gradient Generator",
+    "icon": "icon.png",
+    "author": "Ewan Howell",
+    "description": "Generate hue shifted gradient palettes from a single colour.",
+    "tags": [
+      "Paint",
+      "Palette",
+      "Color"
+    ],
+    "version": "3.0.0",
+    "min_version": "5.0.0",
+    "variant": "both",
+    "website": "https://ewanhowell.com/plugins/colour-gradient-generator/",
+    "repository": "https://github.com/ewanhowell5195/blockbenchPlugins/tree/main/colour_gradient_generator",
+    "bug_tracker": "https://github.com/ewanhowell5195/blockbenchPlugins/issues?title=[Colour Gradient Generator]",
+    "creation_date": "2022-06-02",
+    "has_changelog": true
+  },
+  "minecraft_block_wizard": {
+    "title": "Minecraft Block Wizard",
+    "author": "JannisX11 & Mojang Studios",
+    "icon": "icon.png",
+    "description": "Create custom blocks for Minecraft: Bedrock Edition!",
+    "tags": [
+      "Minecraft: Bedrock Edition"
+    ],
+    "version": "1.7.0",
+    "min_version": "4.8.0",
+    "variant": "both",
+    "creation_date": "2022-10-25",
+    "bug_tracker": "https://github.com/JannisX11/minecraft-wizards/issues/new/choose",
+    "has_changelog": true
+  },
+  "figura_format": {
+    "title": "Figura Model Format",
+    "author": "Katt (KitCat962)",
+    "icon": "icon.svg",
+    "description": "Create models for the Figura mod in a custom format that optimizes Blockbench to work with Figura models.",
+    "tags": [
+      "Minecraft: Java Edition",
+      "Figura"
+    ],
+    "version": "0.1.5",
+    "min_version": "4.8.0",
+    "variant": "both",
+    "await_loading": true,
+    "creation_date": "2023-07-22"
+  },
+  "meshy": {
+    "title": "Meshy",
+    "author": "Shadowkitten47",
+    "creation_date": "2024-09-28",
+    "icon": "diamond",
+    "description": "Enables the use of a meshes in bedrock formats and to export them to Minecraft Bedrock",
+    "variant": "both",
+    "version": "1.0.5",
+    "tags": [
+      "Minecraft: Bedrock Edition",
+      "Entity Models",
+      "Mesh"
+    ],
+    "has_changelog": true,
+    "min_version": "4.10.4",
+    "repository": "https://github.com/Shadowkitten47/Meshy"
+  },
+  "gltf_to_minecraft": {
+    "title": "glTF to Minecraft",
+    "author": "MopicMP",
+    "icon": "view_in_ar",
+    "description": "Convert glTF models — from an archive, a folder or straight from Sketchfab — into cubes Minecraft can use: a GeckoLib model or a Customizable Player Models skin, with bones, textures and animations.",
+    "tags": [
+      "Minecraft: Java Edition",
+      "Import",
+      "Animation"
+    ],
+    "version": "0.1.2",
+    "variant": "both",
+    "min_version": "4.9.0",
+    "website": "https://github.com/MopicMP/gltf-to-minecraft",
+    "repository": "https://github.com/MopicMP/gltf-to-minecraft",
+    "bug_tracker": "https://github.com/MopicMP/gltf-to-minecraft/issues",
+    "creation_date": "2026-08-01"
+  },
+  "bone_view": {
+    "title": "Bone View",
+    "author": "codename-B",
+    "description": "Toggleable view to visualize group pivots and their connections as bones (Blender-like).",
+    "icon": "icon.png",
+    "tags": [
+      "Animation",
+      "Rigging",
+      "Viewport"
+    ],
+    "version": "1.0.0",
+    "min_version": "4.12.6",
+    "variant": "both",
+    "has_changelog": true,
+    "creation_date": "2025-09-17",
+    "repository": "https://github.com/codename-B/bone-view"
+  },
+  "animation_sliders": {
+    "title": "Animation Sliders",
+    "icon": "icon.png",
+    "author": "JannisX11",
+    "description": "Adds multiple sliders to tweak keyframes",
+    "tags": [
+      "Animation"
+    ],
+    "version": "0.5.0",
+    "min_version": "4.8.0",
+    "variant": "both"
+  },
+  "mesh_tools": {
+    "new_repository_format": true,
+    "title": "MTools",
+    "author": "Malik12tree",
+    "icon": "icon.png",
+    "description": "Adds powerful mesh modeling tools, operators and generators!",
+    "version": "2.1.0",
+    "min_version": "4.9.4",
+    "variant": "both",
+    "creation_date": "2022-04-09",
+    "has_changelog": true,
+    "tags": [
+      "Format: Generic Model",
+      "Mesh",
+      "Tool"
+    ]
+  },
+  "outline_creator": {
+    "title": "Outline Creator",
+    "author": "Wither",
+    "description": "Creates stylistic outlines for cubes and meshes using negative scale values.",
+    "about": "Select an element you want to create an outline for, go to the `Tools` menu and click on the `Create Outline` option.",
+    "icon": "crop_square",
+    "contributors": [
+      "SirJain",
+      "CppJavaCoder",
+      "JannisX11"
+    ],
+    "version": "1.2.0",
+    "min_version": "4.2.0",
+    "variant": "both"
+  },
+  "texture_stitcher": {
+    "title": "Texture Stitcher",
+    "icon": "fa-compress-arrows-alt",
+    "author": "McHorse",
+    "description": "Stitch multiple textures into a single texture",
+    "version": "1.0.7",
+    "min_version": "4.8.0",
+    "tags": [
+      "Texture"
+    ],
+    "variant": "both",
+    "has_changelog": true
+  },
+  "player_statue_generator": {
+    "title": "Player Statue Generator",
+    "author": "Wither, dragonmaster95 and 3XH6R",
+    "description": "Generates player shaped models.",
+    "tags": [
+      "Minecraft: Java Edition"
+    ],
+    "icon": "accessibility",
+    "min_version": "3.0.0",
+    "version": "1.0.0",
+    "variant": "both"
+  },
+  "shape_generator": {
+    "title": "Shape Generator",
+    "author": "dragonmaster95",
+    "description": "Generates shapes.",
+    "icon": "pages",
+    "min_version": "3.0.2",
+    "version": "0.0.4",
+    "variant": "both"
+  },
+  "cameras": {
+    "title": "Cameras",
+    "icon": "videocam",
+    "author": "JannisX11",
+    "description": "Adds cameras to Blockbench. Cameras allow you to view the model from different angles, and can be animated to create camera paths.",
+    "about": "Cameras can be added through the Edit menu. Enabling Split Screen from View > Split Screen is recommended to preview what the camera can see while editing it. Right-click the camera in the viewport to link or unlink it to the viewport.",
+    "version": "1.2.2",
+    "min_version": "4.5.0",
+    "variant": "both"
+  },
+  "bbs_exporter": {
+    "title": "BBS Model Ex/importer",
+    "icon": "icon.png",
+    "author": "McHorse",
+    "description": "Adds actions to export/import models in BBS format, which is used by BBS mod.",
+    "version": "1.3.3",
+    "variant": "both",
+    "tags": [
+      "Exporter",
+      "Importer"
+    ],
+    "min_version": "4.8.0",
+    "has_changelog": true
+  },
+  "mesh_to_cube_converter": {
+    "title": "Mesh to Cube Converter",
+    "icon": "icon.svg",
+    "author": "Ewan Howell",
+    "description": "Detect cuboids within meshes and convert them into real cubes.",
+    "tags": [
+      "Meshes",
+      "Cubes",
+      "Utility"
+    ],
+    "version": "1.0.0",
+    "min_version": "5.0.0",
+    "variant": "both",
+    "website": "https://ewanhowell.com/plugins/mesh-to-cube-converter/",
+    "repository": "https://github.com/ewanhowell5195/blockbenchPlugins/tree/main/mesh_to_cube_converter",
+    "bug_tracker": "https://github.com/ewanhowell5195/blockbenchPlugins/issues/new?title=[Mesh to Cube Converter]",
+    "creation_date": "2026-08-15",
+    "has_changelog": true
+  },
+  "pal_bend_player_tools": {
+    "title": "PAL Bend Player Tools",
+    "author": "kltyton",
+    "icon": "icon.png",
+    "description": "Create, import, and export PAL, Emotecraft, DragonCore player-model, and PlayerAnimationLibraryMoreRotation animations.",
+    "tags": [
+      "Minecraft: Java Edition",
+      "Animation",
+      "Tools"
+    ],
+    "version": "0.4.0",
+    "variant": "both",
+    "min_version": "4.8.0",
+    "repository": "https://github.com/kltyton/Pal-bend-player-tools",
+    "bug_tracker": "https://github.com/kltyton/Pal-bend-player-tools/issues"
+  },
+  "animated_platforms": {
+    "title": "Animated Platforms",
+    "author": "Cazfps",
+    "description": "An animated ground plane that makes it easier to animate moving entities (walk cycles, vehicles, etc.). It offers customization for size, rotation, speed, opacity, textures, and per-animation presets so you can tune it to your workflow.",
+    "icon": "icon.svg",
+    "version": "1.0.0",
+    "min_version": "4.8.0",
+    "variant": "both",
+    "new_repository_format": true,
+    "website": "https://www.cazfps.com/links",
+    "tags": [
+      "Minecraft",
+      "Animation",
+      "Tools"
+    ]
+  },
+  "mimodel_format": {
+    "title": "Mine-imator Model Exporter",
+    "icon": "fas.fa-box-open",
+    "author": "JannisX11",
+    "description": "Export .mimodel files for Mine-imator and Modelbench",
+    "tags": [
+      "Exporter"
+    ],
+    "version": "1.0.2",
+    "min_version": "3.7.0",
+    "variant": "both"
+  },
+  "optimize": {
+    "title": "Optimize",
+    "author": "Krozi",
+    "description": "Hide concealed faces for better performance!",
+    "icon": "border_outer",
+    "min_version": "2.0.2",
+    "variant": "both",
+    "version": "1.2.8"
+  },
+  "brush": {
+    "title": "Brush Plus",
+    "icon": "fa-brush",
+    "author": "Malik12tree",
+    "description": "Create/Use custom brushes with dynamic behavior!",
+    "version": "1.0.1",
+    "min_version": "4.4.0",
+    "variant": "both",
+    "tags": [
+      "Paint",
+      "Customization",
+      "Interface"
+    ]
+  },
+  "voxel_shape_generator": {
+    "title": "VoxelShape Generators",
+    "icon": "fa-cubes",
+    "author": "Spectre0987, Nyfaria",
+    "description": "Generates Voxel Shapes (Supports Mojang Mappings and MCP)",
+    "version": "0.2.0",
+    "variant": "both",
+    "tags": [
+      "Minecraft: Java Edition"
+    ]
+  },
+  "emf_animation_addon": {
+    "title": "EMF Animation Addon",
+    "author": "Traben & Ewan Howell",
+    "icon": "icon.png",
+    "description": "Adds extra animation support to CEM Template Loader so that it is compatible with the Entity Model Features mod.",
+    "tags": [
+      "Minecraft: Java Edition",
+      "Entity Models",
+      "Animation"
+    ],
+    "version": "1.0.5",
+    "min_version": "4.9.0",
+    "variant": "both",
+    "dependencies": [
+      "cem_template_loader"
+    ],
+    "creation_date": "2024-06-05",
+    "has_changelog": true
+  },
+  "noise_composite": {
+    "title": "Noise & Composite",
+    "author": "the0dll",
+    "icon": "icon.png",
+    "description": "Advanced procedural noise generator and texture compositor with custom blend modes, alpha masking, and presets.",
+    "version": "1.0.0",
+    "min_version": "4.8.0",
+    "creation_date": "2026-09-12",
+    "variant": "both",
+    "tags": [
+      "Texture",
+      "Paint",
+      "Tool"
+    ]
+  },
+  "easing_peasy": {
+    "title": "Easing Peasy",
+    "author": "Titus Evans (SnaveSutit)",
+    "description": "Adds easing curves to animation keyframes, simplifying the process of creating smooth animations.",
+    "version": "1.0.1",
+    "await_loading": true,
+    "icon": "icon.svg",
+    "variant": "both",
+    "tags": [
+      "Animation",
+      "Easing",
+      "Tools"
+    ],
+    "min_version": "5.1.4",
+    "repository": "https://github.com/SnaveSutit/easing-peasy-blockbench-plugin",
+    "bug_tracker": "https://github.com/SnaveSutit/easing-peasy-blockbench-plugin/issues",
+    "has_changelog": true
+  },
+  "skin_mirror": {
+    "title": "Skin Mirror",
+    "icon": "icon-mirror_x",
+    "author": "oectway",
+    "description": "Tool that allows you to mirror the arms and legs of existing skins to the other side.",
+    "about": "This plugin adds a button under the `Tools` menu that allows you to mirror the arms and legs of existing skins to the other side. Select the type of the skin: Alek (3 Pixel Arm, customSlim) or Steve (4 Pixel Arm, custom). Next, choose whether you want to mirror from left to right, or the other way around. If everything is correct, click \"Confirm\".",
+    "tags": [
+      "Minecraft",
+      "Skins"
+    ],
+    "version": "1.1.0",
+    "min_version": "4.6.0",
+    "variant": "both"
+  },
+  "repeating_textures": {
+    "title": "Repeating Textures",
+    "author": "0x13F",
+    "description": "Enables repeating textures",
+    "icon": "icon.png",
+    "creation_date": "2025-06-15",
+    "version": "3.0.0",
+    "variant": "both",
+    "min_version": "4.12.4",
+    "has_changelog": false,
+    "tags": [
+      "Texture",
+      "Viewport",
+      "Utility"
+    ],
+    "repository": "https://github.com/JannisX11/blockbench-plugins/tree/master/plugins/repeating_textures"
+  },
+  "azurelib_utils": {
+    "title": "AzureLib Animator",
+    "author": "AzureDoom, Eliot Lash, Gecko, McHorse",
+    "icon": "azureicon.png",
+    "description": "Create models, textures, and animations for AzureLib-powered mods using Bedrock-style tools.",
+    "tags": [
+      "Minecraft: Java Edition"
+    ],
+    "version": "2.3.0",
+    "min_version": "4.8.0",
+    "new_repository_format": true,
+    "await_loading": true,
+    "variant": "both",
+    "creation_date": "2023-04-04",
+    "contributes": {
+      "formats": [
+        "azure_model"
+      ]
+    },
+    "has_changelog": true,
+    "website": "https://wiki.azuredoom.com/"
+  },
+  "palette_swap": {
+    "title": "Palette Swap",
+    "author": "Cmetanochkaa (Cmetanochka Creations)",
+    "icon": "icon.png",
+    "description": "Fast palette swap: texture colors are grouped into families by hue, and a whole family of shades is recolored to a new color in one move while preserving light and shadow. Live preview on the model, selection-aware, Undo.",
+    "version": "2.2.0",
+    "variant": "both",
+    "min_version": "4.8.0",
+    "website": "https://discord.gg/Xjp4ApB2qg",
+    "tags": [
+      "Color",
+      "Texture",
+      "Palette"
+    ]
+  },
+  "animated_reference_models": {
+    "title": "Animated Reference Models",
+    "icon": "movie",
+    "author": "Muta & ChatGPT",
+    "description": "Preview and synchronize animations from other open Blockbench projects as transformable reference models.",
+    "tags": [
+      "Animation",
+      "Workflow",
+      "Utility"
+    ],
+    "version": "1.0.0",
+    "min_version": "5.0.0",
+    "variant": "both",
+    "creation_date": "2026-10-03",
+    "has_changelog": true
+  },
+  "obj_animation_export": {
+    "title": "OBJ Animation Exporter",
+    "icon": "icon-objects",
+    "author": "JannisX11",
+    "description": "Exports an animation to OBJ as an OBJ file sequence",
+    "about": "To export, right click an animation and click Export OBJ Sequence.",
+    "version": "0.1.0",
+    "min_version": "4.0.0",
+    "variant": "both",
+    "tags": [
+      "Exporter"
+    ]
+  },
+  "wasd_controls": {
+    "title": "WASD Controls",
+    "icon": "sports_esports",
+    "author": "JannisX11, caioraphael1",
+    "description": "Adds a WASD controlled viewport navigation mode",
+    "about": "The WASD mode can be enabled from the View menu.\nThe keys can be remapped in the keybindings menu.\nThe sensitivity can be changed in the settings under Preview, along with the movement plane.\nHold Control to move faster.",
+    "version": "1.2.2",
+    "min_version": "4.3.0",
+    "variant": "both"
+  },
+  "two_bone_ik": {
+    "title": "IK Tools",
+    "author": "dh",
+    "tags": [
+      "Animation"
+    ],
+    "description": "Two-bone IK, pure FABRIK chain IK, Spline IK, and aim IK with IK/FK blending, project-saved constraints, live preview, and individual or batch pose and frame-range baking.",
+    "icon": "precision_manufacturing",
+    "version": "2.6.1",
+    "min_version": "5.1.0",
+    "variant": "both"
+  },
+  "optifine_player_models": {
+    "title": "OptiFine Player Models",
+    "icon": "icon.png",
+    "author": "Ewan Howell",
+    "description": "Adds a new format that allows you to create OptiFine player models.",
+    "tags": [
+      "Minecraft: Java Edition",
+      "OptiFine",
+      "Player Models"
+    ],
+    "version": "1.5.2",
+    "min_version": "5.0.0",
+    "variant": "both",
+    "await_loading": true,
+    "creation_date": "2022-05-29",
+    "contributes": {
+      "formats": [
+        "optifine_player_model"
+      ]
+    },
+    "website": "https://ewanhowell.com/plugins/optifine-player-models/",
+    "repository": "https://github.com/ewanhowell5195/blockbenchPlugins/tree/main/optifine_player_models",
+    "bug_tracker": "https://github.com/ewanhowell5195/blockbenchPlugins/issues?title=[OptiFine Player Models]",
+    "has_changelog": true
+  },
+  "preview_scene_customiser": {
+    "title": "Preview Scene Customiser",
+    "icon": "icon.png",
+    "author": "Ewan Howell",
+    "description": "Create your very own preview scenes. Download preview scenes from the Preview Scene Store. Edit and manage existing preview scenes.",
+    "tags": [
+      "Preview Scenes",
+      "Blockbench"
+    ],
+    "version": "1.2.1",
+    "min_version": "5.0.0",
+    "variant": "both",
+    "creation_date": "2022-10-14",
+    "await_loading": true,
+    "has_changelog": true,
+    "website": "https://ewanhowell.com/plugins/preview-scene-customiser/",
+    "repository": "https://github.com/ewanhowell5195/blockbenchPlugins/tree/main/preview-scene-customiser",
+    "bug_tracker": "https://github.com/ewanhowell5195/blockbenchPlugins/issues/new?title=[Preview Scene Customiser]"
+  },
+  "rainbow_road_game": {
+    "title": "Rainbow Road Game",
+    "author": "JannisX11",
+    "icon": "icon.png",
+    "description": "The rainbow road racing minigame from April fools day 2024! Turn your model into a race car and take it for a spin!",
+    "tags": [
+      "Minigame"
+    ],
+    "version": "0.1.1",
+    "min_version": "4.8.0",
+    "variant": "both",
+    "creation_date": "2024-04-1"
+  },
+  "root_motion_extractor": {
+    "title": "Root Motion Extractor",
+    "icon": "fa-exchange",
+    "author": "Tschipp",
+    "description": "Attempts to extract root motion from an animation",
+    "about": "This plugin extracts the velocity in m/s for an animation, and provides a value to be used in a movement component to achieve that exact speed. This helps reduce/eliminate foot sliding.",
+    "tags": [
+      "Minecraft: Bedrock Edition",
+      "Animation",
+      "Root Motion"
+    ],
+    "version": "1.1.0",
+    "variant": "both"
+  },
+  "outliner_group_exporter": {
+    "title": "Group Exporter",
+    "author": "MrCrayfish",
+    "creation_date": "2025-03-19",
+    "icon": "icon.png",
+    "description": "A simple plugin to allow you to export a group from the outliner as a model. Only cubes inside the group will be exported.",
+    "variant": "both",
+    "version": "1.0.0",
+    "tags": [
+      "Minecraft: Java Edition"
+    ],
+    "has_changelog": true,
+    "min_version": "4.10.1",
+    "repository": "https://github.com/JannisX11/blockbench-plugins/tree/master/plugins/outliner_group_exporter"
+  },
+  "pluginstats": {
+    "title": "Plugin Statistics",
+    "icon": "trending_up",
+    "author": "Malik12tree",
+    "description": "View download statistics of your blockbench plugin",
+    "version": "1.3.0",
+    "variant": "both",
+    "tags": [
+      "Blockbench",
+      "Plugins",
+      "Development"
+    ]
+  }
+}

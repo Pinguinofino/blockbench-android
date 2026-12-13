@@ -1,0 +1,520 @@
+{
+  "source": "JannisX11/blockbench-plugins",
+  "commit": "1c4e7e9fd4688aa02770c9ce0a9623a7a99a494f",
+  "plugins": {
+    "minecraft_title_generator": {
+      "version": "1.10.5",
+      "requested_version": "1.10.5",
+      "source": "plugins/minecraft_title_generator/minecraft_title_generator.js",
+      "new_repository_format": true,
+      "files": [
+        "plugins/minecraft_title_generator/about.md",
+        "plugins/minecraft_title_generator/changelog.json",
+        "plugins/minecraft_title_generator/icon.png",
+        "plugins/minecraft_title_generator/minecraft_title_generator.js"
+      ]
+    },
+    "geckolib": {
+      "version": "4.2.5",
+      "requested_version": "4.2.5",
+      "source": "plugins/geckolib/geckolib.js",
+      "new_repository_format": true,
+      "files": [
+        "plugins/geckolib/README.md",
+        "plugins/geckolib/about.md",
+        "plugins/geckolib/changelog.json",
+        "plugins/geckolib/geckolib.js",
+        "plugins/geckolib/icon.png",
+        "plugins/geckolib/members.yml",
+        "plugins/geckolib/src/.eslintrc.cjs",
+        "plugins/geckolib/src/.gitignore",
+        "plugins/geckolib/src/.nvmrc",
+        "plugins/geckolib/src/eslint.config.js",
+        "plugins/geckolib/src/jest.config.js",
+        "plugins/geckolib/src/package-lock.json",
+        "plugins/geckolib/src/package.json",
+        "plugins/geckolib/src/resources/armorTemplate.json",
+        "plugins/geckolib/src/resources/easing_keyframes.css",
+        "plugins/geckolib/src/scripts/updateManifest.mjs",
+        "plugins/geckolib/src/tests/easing.test.ts",
+        "plugins/geckolib/src/ts/animationUi.ts",
+        "plugins/geckolib/src/ts/codec.ts",
+        "plugins/geckolib/src/ts/constants.ts",
+        "plugins/geckolib/src/ts/easing.ts",
+        "plugins/geckolib/src/ts/events.ts",
+        "plugins/geckolib/src/ts/index.ts",
+        "plugins/geckolib/src/ts/keyframe.ts",
+        "plugins/geckolib/src/ts/utils.ts",
+        "plugins/geckolib/src/tsconfig.json",
+        "plugins/geckolib/src/types/blockbench-types.d.ts",
+        "plugins/geckolib/src/webpack.config.js"
+      ]
+    },
+    "minecraft_entity_wizard": {
+      "version": "1.8.3",
+      "requested_version": "1.8.3",
+      "source": "plugins/minecraft_entity_wizard/minecraft_entity_wizard.js",
+      "new_repository_format": true,
+      "files": [
+        "plugins/minecraft_entity_wizard/about.md",
+        "plugins/minecraft_entity_wizard/changelog.json",
+        "plugins/minecraft_entity_wizard/icon.png",
+        "plugins/minecraft_entity_wizard/minecraft_entity_wizard.js"
+      ]
+    },
+    "minecraft_item_wizard": {
+      "version": "1.2.4",
+      "requested_version": "1.2.4",
+      "source": "plugins/minecraft_item_wizard/minecraft_item_wizard.js",
+      "new_repository_format": true,
+      "files": [
+        "plugins/minecraft_item_wizard/about.md",
+        "plugins/minecraft_item_wizard/changelog.json",
+        "plugins/minecraft_item_wizard/icon.png",
+        "plugins/minecraft_item_wizard/minecraft_item_wizard.js"
+      ]
+    },
+    "cem_template_loader": {
+      "version": "9.2.0",
+      "requested_version": "9.2.0",
+      "source": "plugins/cem_template_loader/cem_template_loader.js",
+      "new_repository_format": true,
+      "files": [
+        "plugins/cem_template_loader/about.md",
+        "plugins/cem_template_loader/cem_template_loader.js",
+        "plugins/cem_template_loader/changelog.json",
+        "plugins/cem_template_loader/icon.png"
+      ]
+    },
+    "colour_gradient_generator": {
+      "version": "3.0.0",
+      "requested_version": "3.0.0",
+      "source": "plugins/colour_gradient_generator/colour_gradient_generator.js",
+      "new_repository_format": true,
+      "files": [
+        "plugins/colour_gradient_generator/about.md",
+        "plugins/colour_gradient_generator/changelog.json",
+        "plugins/colour_gradient_generator/colour_gradient_generator.js",
+        "plugins/colour_gradient_generator/icon.png"
+      ]
+    },
+    "minecraft_block_wizard": {
+      "version": "1.7.0",
+      "requested_version": "1.7.0",
+      "source": "plugins/minecraft_block_wizard/minecraft_block_wizard.js",
+      "new_repository_format": true,
+      "files": [
+        "plugins/minecraft_block_wizard/about.md",
+        "plugins/minecraft_block_wizard/changelog.json",
+        "plugins/minecraft_block_wizard/icon.png",
+        "plugins/minecraft_block_wizard/minecraft_block_wizard.js"
+      ]
+    },
+    "figura_format": {
+      "version": "0.1.5",
+      "requested_version": "0.1.5",
+      "source": "plugins/figura_format/figura_format.js",
+      "new_repository_format": true,
+      "files": [
+        "plugins/figura_format/about.md",
+        "plugins/figura_format/figura_format.js",
+        "plugins/figura_format/icon.svg",
+        "plugins/figura_format/members.yml"
+      ]
+    },
+    "meshy": {
+      "version": "1.0.5",
+      "requested_version": "1.0.5",
+      "source": "plugins/meshy/meshy.js",
+      "new_repository_format": true,
+      "files": [
+        "plugins/meshy/LICENSE.MD",
+        "plugins/meshy/about.md",
+        "plugins/meshy/changelog.json",
+        "plugins/meshy/members.yml",
+        "plugins/meshy/meshy.js"
+      ]
+    },
+    "gltf_to_minecraft": {
+      "version": "0.1.2",
+      "requested_version": "0.1.2",
+      "source": "plugins/gltf_to_minecraft/gltf_to_minecraft.js",
+      "new_repository_format": true,
+      "files": [
+        "plugins/gltf_to_minecraft/LICENSE.MD",
+        "plugins/gltf_to_minecraft/about.md",
+        "plugins/gltf_to_minecraft/gltf_to_minecraft.js"
+      ]
+    },
+    "bone_view": {
+      "version": "1.0.0",
+      "requested_version": "1.0.0",
+      "source": "plugins/bone_view/bone_view.js",
+      "new_repository_format": true,
+      "files": [
+        "plugins/bone_view/LICENSE.md",
+        "plugins/bone_view/README.md",
+        "plugins/bone_view/about.md",
+        "plugins/bone_view/animation.gif",
+        "plugins/bone_view/bone_view.js",
+        "plugins/bone_view/changelog.json",
+        "plugins/bone_view/icon.png",
+        "plugins/bone_view/members.yml"
+      ]
+    },
+    "animation_sliders": {
+      "version": "0.5.0",
+      "requested_version": "0.5.0",
+      "source": "plugins/animation_sliders/animation_sliders.js",
+      "new_repository_format": true,
+      "files": [
+        "plugins/animation_sliders/LICENSE.MD",
+        "plugins/animation_sliders/about.md",
+        "plugins/animation_sliders/animation_sliders.js",
+        "plugins/animation_sliders/icon.png",
+        "plugins/animation_sliders/members.yml"
+      ]
+    },
+    "mesh_tools": {
+      "version": "2.1.0",
+      "requested_version": "2.1.0",
+      "source": "plugins/mesh_tools/mesh_tools.js",
+      "new_repository_format": true,
+      "files": [
+        "plugins/mesh_tools/about.md",
+        "plugins/mesh_tools/changelog.json",
+        "plugins/mesh_tools/icon.png",
+        "plugins/mesh_tools/mesh_tools.js"
+      ]
+    },
+    "outline_creator": {
+      "version": "1.2.0",
+      "requested_version": "1.2.0",
+      "source": "plugins/outline_creator.js",
+      "new_repository_format": false,
+      "files": [
+        "plugins/outline_creator.js"
+      ]
+    },
+    "texture_stitcher": {
+      "version": "1.0.7",
+      "requested_version": "1.0.7",
+      "source": "plugins/texture_stitcher/texture_stitcher.js",
+      "new_repository_format": true,
+      "files": [
+        "plugins/texture_stitcher/about.md",
+        "plugins/texture_stitcher/changelog.json",
+        "plugins/texture_stitcher/texture_stitcher.js"
+      ]
+    },
+    "player_statue_generator": {
+      "version": "1.0.0",
+      "requested_version": "2.0.2",
+      "source": "plugins/player_statue_generator.js",
+      "new_repository_format": false,
+      "files": [
+        "plugins/player_statue_generator.js"
+      ]
+    },
+    "shape_generator": {
+      "version": "0.0.4",
+      "requested_version": "0.0.4",
+      "source": "plugins/shape_generator.js",
+      "new_repository_format": false,
+      "files": [
+        "plugins/shape_generator.js"
+      ]
+    },
+    "cameras": {
+      "version": "1.2.2",
+      "requested_version": "1.2.2",
+      "source": "plugins/cameras.js",
+      "new_repository_format": false,
+      "files": [
+        "plugins/cameras.js"
+      ]
+    },
+    "bbs_exporter": {
+      "version": "1.3.3",
+      "requested_version": "1.3.3",
+      "source": "plugins/bbs_exporter/bbs_exporter.js",
+      "new_repository_format": true,
+      "files": [
+        "plugins/bbs_exporter/about.md",
+        "plugins/bbs_exporter/bbs_exporter.js",
+        "plugins/bbs_exporter/changelog.json",
+        "plugins/bbs_exporter/icon.png"
+      ]
+    },
+    "mesh_to_cube_converter": {
+      "version": "1.0.0",
+      "requested_version": "1.0.0",
+      "source": "plugins/mesh_to_cube_converter/mesh_to_cube_converter.js",
+      "new_repository_format": true,
+      "files": [
+        "plugins/mesh_to_cube_converter/about.md",
+        "plugins/mesh_to_cube_converter/changelog.json",
+        "plugins/mesh_to_cube_converter/icon.svg",
+        "plugins/mesh_to_cube_converter/mesh_to_cube_converter.js"
+      ]
+    },
+    "pal_bend_player_tools": {
+      "version": "0.4.0",
+      "requested_version": "0.4.0",
+      "source": "plugins/pal_bend_player_tools/pal_bend_player_tools.js",
+      "new_repository_format": true,
+      "files": [
+        "plugins/pal_bend_player_tools/about.md",
+        "plugins/pal_bend_player_tools/icon.png",
+        "plugins/pal_bend_player_tools/members.yml",
+        "plugins/pal_bend_player_tools/pal_bend_player_tools.js",
+        "plugins/pal_bend_player_tools/player_model.geo.png"
+      ]
+    },
+    "animated_platforms": {
+      "version": "1.0.0",
+      "requested_version": "1.0.0",
+      "source": "plugins/animated_platforms/animated_platforms.js",
+      "new_repository_format": true,
+      "files": [
+        "plugins/animated_platforms/about.md",
+        "plugins/animated_platforms/animated_platforms.js",
+        "plugins/animated_platforms/cazfps.png",
+        "plugins/animated_platforms/icon.svg"
+      ]
+    },
+    "mimodel_format": {
+      "version": "1.0.2",
+      "requested_version": "1.0.2",
+      "source": "plugins/mimodel_format.js",
+      "new_repository_format": false,
+      "files": [
+        "plugins/mimodel_format.js"
+      ]
+    },
+    "optimize": {
+      "version": "1.2.8",
+      "requested_version": "1.2.8",
+      "source": "plugins/optimize.js",
+      "new_repository_format": false,
+      "files": [
+        "plugins/optimize.js"
+      ]
+    },
+    "brush": {
+      "version": "1.0.1",
+      "requested_version": "1.0.1",
+      "source": "plugins/brush.js",
+      "new_repository_format": false,
+      "files": [
+        "plugins/brush.js"
+      ]
+    },
+    "voxel_shape_generator": {
+      "version": "0.2.0",
+      "requested_version": "0.2.0",
+      "source": "plugins/voxel_shape_generator.js",
+      "new_repository_format": false,
+      "files": [
+        "plugins/voxel_shape_generator.js"
+      ]
+    },
+    "emf_animation_addon": {
+      "version": "1.0.5",
+      "requested_version": "1.0.5",
+      "source": "plugins/emf_animation_addon/emf_animation_addon.js",
+      "new_repository_format": true,
+      "files": [
+        "plugins/emf_animation_addon/about.md",
+        "plugins/emf_animation_addon/changelog.json",
+        "plugins/emf_animation_addon/emf_animation_addon.js",
+        "plugins/emf_animation_addon/icon.png",
+        "plugins/emf_animation_addon/members.yml"
+      ]
+    },
+    "noise_composite": {
+      "version": "1.0.0",
+      "requested_version": "1.0.0",
+      "source": "plugins/noise_composite/noise_composite.js",
+      "new_repository_format": true,
+      "files": [
+        "plugins/noise_composite/about.md",
+        "plugins/noise_composite/icon.png",
+        "plugins/noise_composite/noise_composite.js"
+      ]
+    },
+    "easing_peasy": {
+      "version": "1.0.1",
+      "requested_version": "1.0.1",
+      "source": "plugins/easing_peasy/easing_peasy.js",
+      "new_repository_format": true,
+      "files": [
+        "plugins/easing_peasy/about.md",
+        "plugins/easing_peasy/changelog.json",
+        "plugins/easing_peasy/easing_peasy.js",
+        "plugins/easing_peasy/icon.svg",
+        "plugins/easing_peasy/members.yml"
+      ]
+    },
+    "skin_mirror": {
+      "version": "1.1.0",
+      "requested_version": "1.1.0",
+      "source": "plugins/skin_mirror.js",
+      "new_repository_format": false,
+      "files": [
+        "plugins/skin_mirror.js"
+      ]
+    },
+    "repeating_textures": {
+      "version": "3.0.0",
+      "requested_version": "3.0.0",
+      "source": "plugins/repeating_textures/repeating_textures.js",
+      "new_repository_format": true,
+      "files": [
+        "plugins/repeating_textures/LICENSE.MD",
+        "plugins/repeating_textures/about.md",
+        "plugins/repeating_textures/icon.png",
+        "plugins/repeating_textures/members.yml",
+        "plugins/repeating_textures/repeating_textures.js"
+      ]
+    },
+    "azurelib_utils": {
+      "version": "2.3.0",
+      "requested_version": "2.3.0",
+      "source": "plugins/azurelib_utils/azurelib_utils.js",
+      "new_repository_format": true,
+      "files": [
+        "plugins/azurelib_utils/LICENSE.MD",
+        "plugins/azurelib_utils/about.md",
+        "plugins/azurelib_utils/azureicon.png",
+        "plugins/azurelib_utils/azurelib_utils.js",
+        "plugins/azurelib_utils/azurelib_utils.js.LICENSE.txt",
+        "plugins/azurelib_utils/changelog.json",
+        "plugins/azurelib_utils/members.yml"
+      ]
+    },
+    "palette_swap": {
+      "version": "2.2.0",
+      "requested_version": "2.2.0",
+      "source": "plugins/palette_swap/palette_swap.js",
+      "new_repository_format": true,
+      "files": [
+        "plugins/palette_swap/LICENSE.MD",
+        "plugins/palette_swap/about.md",
+        "plugins/palette_swap/icon.png",
+        "plugins/palette_swap/members.yml",
+        "plugins/palette_swap/palette_swap.js"
+      ]
+    },
+    "animated_reference_models": {
+      "version": "1.0.0",
+      "requested_version": "1.0.0",
+      "source": "plugins/animated_reference_models/animated_reference_models.js",
+      "new_repository_format": true,
+      "files": [
+        "plugins/animated_reference_models/about.md",
+        "plugins/animated_reference_models/animated_reference_models.js",
+        "plugins/animated_reference_models/changelog.json"
+      ]
+    },
+    "obj_animation_export": {
+      "version": "0.1.0",
+      "requested_version": "0.1.0",
+      "source": "plugins/obj_animation_export.js",
+      "new_repository_format": false,
+      "files": [
+        "plugins/obj_animation_export.js"
+      ]
+    },
+    "wasd_controls": {
+      "version": "1.2.2",
+      "requested_version": "1.2.2",
+      "source": "plugins/wasd_controls.js",
+      "new_repository_format": false,
+      "files": [
+        "plugins/wasd_controls.js"
+      ]
+    },
+    "two_bone_ik": {
+      "version": "2.6.1",
+      "requested_version": "2.6.1",
+      "source": "plugins/two_bone_ik/two_bone_ik.js",
+      "new_repository_format": true,
+      "files": [
+        "plugins/two_bone_ik/about.md",
+        "plugins/two_bone_ik/two_bone_ik.js"
+      ]
+    },
+    "optifine_player_models": {
+      "version": "1.5.2",
+      "requested_version": "1.5.2",
+      "source": "plugins/optifine_player_models/optifine_player_models.js",
+      "new_repository_format": true,
+      "files": [
+        "plugins/optifine_player_models/about.md",
+        "plugins/optifine_player_models/changelog.json",
+        "plugins/optifine_player_models/icon.png",
+        "plugins/optifine_player_models/optifine_player_models.js"
+      ]
+    },
+    "preview_scene_customiser": {
+      "version": "1.2.1",
+      "requested_version": "1.2.1",
+      "source": "plugins/preview_scene_customiser/preview_scene_customiser.js",
+      "new_repository_format": true,
+      "files": [
+        "plugins/preview_scene_customiser/about.md",
+        "plugins/preview_scene_customiser/changelog.json",
+        "plugins/preview_scene_customiser/icon.png",
+        "plugins/preview_scene_customiser/preview_scene_customiser.js"
+      ]
+    },
+    "rainbow_road_game": {
+      "version": "0.1.1",
+      "requested_version": "0.1.1",
+      "source": "plugins/rainbow_road_game/rainbow_road_game.js",
+      "new_repository_format": true,
+      "files": [
+        "plugins/rainbow_road_game/LICENSE.MD",
+        "plugins/rainbow_road_game/about.md",
+        "plugins/rainbow_road_game/icon.png",
+        "plugins/rainbow_road_game/rainbow_road_game.js"
+      ]
+    },
+    "root_motion_extractor": {
+      "version": "1.1.0",
+      "requested_version": "1.1.0",
+      "source": "plugins/root_motion_extractor.js",
+      "new_repository_format": false,
+      "files": [
+        "plugins/root_motion_extractor.js"
+      ]
+    },
+    "outliner_group_exporter": {
+      "version": "1.0.0",
+      "requested_version": "1.0.0",
+      "source": "plugins/outliner_group_exporter/outliner_group_exporter.js",
+      "new_repository_format": true,
+      "files": [
+        "plugins/outliner_group_exporter/LICENSE.MD",
+        "plugins/outliner_group_exporter/about.md",
+        "plugins/outliner_group_exporter/changelog.json",
+        "plugins/outliner_group_exporter/icon.png",
+        "plugins/outliner_group_exporter/members.yml",
+        "plugins/outliner_group_exporter/outliner_group_exporter.js"
+      ]
+    },
+    "pluginstats": {
+      "version": "1.3.0",
+      "requested_version": "1.3.0",
+      "source": "plugins/pluginstats.js",
+      "new_repository_format": false,
+      "files": [
+        "plugins/pluginstats.js"
+      ]
+    }
+  },
+  "version_mismatches": [
+    "player_statue_generator: pedida 2.0.2, disponible 1.0.0"
+  ]
+}
